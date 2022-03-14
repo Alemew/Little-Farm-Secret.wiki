@@ -1,1 +1,1 @@
-Welcome to the FueraPuzzle wiki!
+Welcome to the Little Farm Secret wiki!
